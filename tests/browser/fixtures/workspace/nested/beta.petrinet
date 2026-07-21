@@ -1,0 +1,6 @@
+net beta "Nested beta net"
+
+$seed: Seed {}
+@consume: (source) -Seed-> [step]
+@produce: [step] -Done-> (sink)
+marking initial (source) <- $seed

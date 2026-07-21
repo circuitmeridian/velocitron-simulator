@@ -1,0 +1,59 @@
+{
+  "author": "Matthew R. Scott",
+  "bugs": {
+    "url": "https://github.com/circuitmeridian/velocitron-simulator/issues"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.29.0",
+    "@monaco-editor/react": "4.7.0",
+    "@velocitron/core": "0.1.0",
+    "@xyflow/react": "12.11.2",
+    "fflate": "0.8.3",
+    "monaco-editor": "0.55.1",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "zod": "4.4.3"
+  },
+  "description": "Browser simulator for Velocitron typed colored Petri nets: editing, compilation, Graphviz layout, structural simulation, MCP live source control, and file-backed workspace mode.",
+  "devDependencies": {
+    "@playwright/test": "1.61.1",
+    "@testing-library/dom": "10.4.1",
+    "@testing-library/jest-dom": "6.9.1",
+    "@testing-library/react": "16.3.2",
+    "@testing-library/user-event": "14.6.1",
+    "@types/node": "24.13.3",
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.3",
+    "jsdom": "29.1.1",
+    "typescript": "7.0.2",
+    "vite": "8.1.5",
+    "vitest": "4.1.10"
+  },
+  "engines": {
+    "node": ">=20.19.0"
+  },
+  "homepage": "https://github.com/circuitmeridian/velocitron-simulator",
+  "license": "MIT",
+  "name": "@velocitron/simulator",
+  "packageManager": "pnpm@11.13.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/circuitmeridian/velocitron-simulator.git"
+  },
+  "scripts": {
+    "build": "pnpm run build:browser && pnpm run build:server",
+    "build:browser": "vite build",
+    "build:server": "tsc -b tsconfig.server.json --clean && tsc -b tsconfig.server.json",
+    "dev": "vite",
+    "start": "pnpm run build && node dist/server/index.js",
+    "start:prebuilt": "node dist/server/index.js",
+    "test": "pnpm run test:unit && pnpm run test:server",
+    "test:browser": "playwright test",
+    "test:server": "vitest run --config vitest.server.config.ts --passWithNoTests",
+    "test:unit": "vitest run --passWithNoTests",
+    "typecheck": "tsc -p tsconfig.browser.json && tsc -p tsconfig.server.json --noEmit && tsc -p tsconfig.tools.json"
+  },
+  "type": "module",
+  "version": "0.1.0"
+}

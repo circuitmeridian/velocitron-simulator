@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "noEmit": true,
+    "types": [
+      "node"
+    ]
+  },
+  "extends": "./tsconfig.base.json",
+  "include": [
+    "vite.config.ts",
+    "vitest.config.ts",
+    "vitest.server.config.ts",
+    "tests/server/**/*.ts",
+    "playwright.config.ts"
+  ]
+}

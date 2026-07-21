@@ -1,0 +1,7 @@
+net alpha "Standalone alpha net"
+
+$coin: Coin {"value":1}
+@consume: (slot) -Coin-> [deposit]
+@produce: [deposit] -Receipt-> (receipt)
+@produce data {"accepted":true}
+marking initial (slot) <- $coin

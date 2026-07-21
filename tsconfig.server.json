@@ -1,0 +1,21 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "declaration": true,
+    "declarationMap": true,
+    "lib": [
+      "ES2022"
+    ],
+    "outDir": "dist/server",
+    "rootDir": "src/server",
+    "sourceMap": true,
+    "tsBuildInfoFile": "dist/server.tsbuildinfo",
+    "types": [
+      "node"
+    ]
+  },
+  "extends": "./tsconfig.base.json",
+  "include": [
+    "src/server/**/*.ts"
+  ]
+}

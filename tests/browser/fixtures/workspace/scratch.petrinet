@@ -1,0 +1,6 @@
+net scratch "Mutable scratch net"
+
+$tok: Tok {}
+@consume: (start) -Tok-> [go]
+@produce: [go] -Tok-> (finish)
+marking initial (start) <- $tok
