@@ -512,7 +512,7 @@ packages:
     os: [win32]
 
   '@velocitron/core@0.1.0':
-    resolution: {integrity: sha512-EcgXUB3pfyN5dJyyRC7y4YCxO/fEgoX2IMclVAz6xV3eNTUxfpEDBlNWvZicHWYcw6xTQK8pTcbebtz0zJz3qg==}
+    resolution: {integrity: sha512-gkVzBeUQ3CmvcOdN1rSdhtyhTuc3Of9y+xTacrJgxgSHVpUpafNy9UwBPP21q7gSPit4kep6j/f/ezh6tS9qDQ==}
     engines: {node: '>=20.19.0'}
 
   '@vitejs/plugin-react@6.0.3':
